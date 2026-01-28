@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover premium musical instruments and hardware at SonicVault. Shop guitars, synths, drums, and studio gear. Professional quality, fast shipping.">
+    <meta name="keywords" content="music store, instruments, guitars, synthesizers, drums, studio equipment, online music shop">
+    <meta property="og:title" content="SonicVault - Premium Musical Instruments">
+    <meta property="og:description" content="Upgrade your sound with our curated collection of professional-grade instruments and hardware.">
+    <meta property="og:image" content="assets/hero-bg.png">
+    <meta name="theme-color" content="#4169E1">
+    <title>SonicVault | Premium Music Instruments & Hardware</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon (using a placeholder for now or emoji) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎵</text></svg>">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Sonic<span>Vault</span>.</a>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="icon-btn" aria-label="Search">
+                    <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                </button>
+                <button class="icon-btn cart-btn" aria-label="Cart">
+                    <svg width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                    <span class="cart-badge">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="assets/hero-bg.png" alt="Music Studio Background" loading="lazy">
+            <div class="overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <span class="badge fade-up">Premium Audio Gear</span>
+            <h1 class="fade-up delay-1">Amplify Your <br>Creative Potential</h1>
+            <p class="fade-up delay-2">Discover world-class instruments and hardware for musicians who demand perfection. From studio to stage, we have you covered.</p>
+            <div class="hero-btns fade-up delay-3">
+                <a href="#shop" class="btn btn-primary">Shop Now</a>
+                <a href="#categories" class="btn btn-outline">Explore Categories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Browse by Category</h2>
+                <a href="#shop" class="view-all">View All <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="cat-content">
+                        <h3>Electric Guitars</h3>
+                        <p>Shred with style</p>
+                    </div>
+                    <div class="cat-overlay"></div>
+                </div>
+                <div class="category-card">
+                    <div class="cat-content">
+                        <h3>Synthesizers</h3>
+                        <p>Analog & Digital</p>
+                    </div>
+                    <div class="cat-overlay"></div>
+                </div>
+                <div class="category-card">
+                    <div class="cat-content">
+                        <h3>Percussion</h3>
+                        <p>Keep the beat</p>
+                    </div>
+                    <div class="cat-overlay"></div>
+                </div>
+                <div class="category-card">
+                    <div class="cat-content">
+                        <h3>Studio Gear</h3>
+                        <p>Record & Mix</p>
+                    </div>
+                    <div class="cat-overlay"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="shop" class="section bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Latest Arrivals</h2>
+                <p>Hand-picked equipment for the modern artist.</p>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/guitar.png" alt="Royal Blue Electric Guitar" loading="lazy">
+                        <button class="add-to-cart" aria-label="Add to cart">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Guitars</span>
+                        <h3>Stratosphere Elite</h3>
+                        <p class="price">$1,299.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 2 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/synth.png" alt="Analog Synthesizer" loading="lazy">
+                        <button class="add-to-cart" aria-label="Add to cart">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Synths</span>
+                        <h3>Odyssey X Mark II</h3>
+                        <p class="price">$899.00</p>
+                    </div>
+                </article>
+
+                <!-- Product 3 -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/drums.png" alt="Professional Drum Kit" loading="lazy">
+                        <button class="add-to-cart" aria-label="Add to cart">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Drums</span>
+                        <h3>Thunder Custom Kit</h3>
+                        <p class="price">$2,499.00</p>
+                    </div>
+                </article>
+                
+                <!-- Product 4 (Placeholder reused for layout balance, using guitar again with filter or different text) -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="assets/guitar.png" alt="Bass Guitar" loading="lazy" style="filter: hue-rotate(45deg);">
+                        <button class="add-to-cart" aria-label="Add to cart">
+                            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-cat">Bass</span>
+                        <h3>Deep Impact Pro</h3>
+                        <p class="price">$1,150.00</p>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>Every instrument is inspected by our expert technicians before shipping.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </div>
+                    <h3>Fast Shipping</h3>
+                    <p>Get your gear when you need it with our expedited delivery network.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <h3>Expert Support</h3>
+                    <p>Our team of musicians is here to help you find your perfect sound.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container newsletter-content">
+            <h2>Join the Sound Wave</h2>
+            <p>Subscribe for exclusive deals, new arrivals, and music tips.</p>
+            <form class="newsletter-form" onsubmit="event.preventDefault();">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">Sonic<span>Vault</span>.</a>
+                <p>Your premier destination for high-quality musical instruments and studio hardware.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Guitars</a></li>
+                    <li><a href="#">Keyboards</a></li>
+                    <li><a href="#">Drums</a></li>
+                    <li><a href="#">Studio</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+                    <a href="#" aria-label="Twitter"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SonicVault Instruments. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
